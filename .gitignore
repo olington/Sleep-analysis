@@ -1,0 +1,11 @@
+# Data files (download separately, see README)
+*.csv
+*.sas7bdat
+
+# SAS logs and output
+*.log
+*.lst
+
+# OS files
+.DS_Store
+Thumbs.db
