@@ -64,7 +64,7 @@ Sleep habits affect wellbeing and academic performance. This analysis asks five 
 
 ## Data
 
-- **Source:** The *SleepStudy* dataset (253 university students), from Onyper et al. (2012), *"Class start times, sleep, and academic performance in college"*, distributed with the Lock5 textbook datasets.
+- **Source:** The *SleepStudy* dataset (253 university students), from Onyper et al. (2012), *"Class start times, sleep, and academic performance in college"*.
 - **Groups:** 41 Larks, 49 Owls, 163 Neither.
 
 | Variable | Description |
